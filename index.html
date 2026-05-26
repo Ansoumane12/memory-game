@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeu des Nombres</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- ÉCRAN D'ACCUEIL -->
+  <div class="screen active" id="startScreen">
+    <div class="logo-mark"><span>№</span></div>
+    <h1 class="game-title">Nombre</h1>
+    <p class="game-subtitle">Jeu de réflexes</p>
+    <p class="start-desc">
+      Un nombre aléatoire s'affiche toutes les <strong>500 ms</strong>.<br>
+      Appuyez sur le bon chiffre avant qu'il ne change.<br>
+      Vous avez <strong>60 secondes</strong>. Bonne chance.
+    </p>
+    <button class="btn-start" id="btnStart">Lancer le jeu</button>
+  </div>
+
+  <!-- ÉCRAN DE JEU -->
+  <div class="screen" id="gameScreen">
+    <div class="hud">
+      <div class="hud-block">
+        <span class="hud-label">Score</span>
+        <span class="hud-value" id="scoreValue">0</span>
+      </div>
+      <div class="hud-divider"></div>
+      <div class="hud-block">
+        <span class="hud-label">Temps</span>
+        <span class="hud-value" id="timerValue">60</span>
+      </div>
+    </div>
+    <div class="number-display">
+      <div class="nd-label">Appuyez sur ce nombre</div>
+      <div class="nd-number" id="currentNumber">—</div>
+    </div>
+    <div class="feedback" id="feedback"></div>
+    <div class="numpad" id="numpad"></div>
+  </div>
+
+  <!-- ÉCRAN DE FIN -->
+  <div class="screen" id="endScreen">
+    <div class="end-badge">Partie terminée</div>
+    <h2 class="end-title">Fin du jeu</h2>
+    <p class="end-subtitle">Résultat final</p>
+    <div class="score-display">
+      <div class="score-label">Score obtenu</div>
+      <div class="score-big" id="finalScore">0</div>
+      <div class="score-unit">points</div>
+    </div>
+    <button class="btn-restart" id="btnRestart">Rejouer</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
